@@ -18,3 +18,4 @@ This project automates the creation of a custom AWS network and deploys an Ubunt
 
 ## Deployment Proof
 ![Deployment Output](output-screenshot.png)
+    
